@@ -1,16 +1,16 @@
 Package: com.thebesttimeyt1.multiagent
-Version: 0.4
+Version: 1.1
 Architecture: iphoneos-arm
 Maintainer: THEBESTTIMEYT
 Installed-Size: 568
 Depends: firmware (>= 7.0)
-Filename: ./debs/com.thebesttimeyt1.multiagent_0.4_iphoneos-arm.deb
-Size: 436708
-MD5sum: 1a386459b77009604ef21e5daa6c8cdd
-SHA1: dacca2504209348f5da10b40c634e8d9bc980bc8
-SHA256: 42cb30c01055a608282f6659552e5b64f128b22a30e166f08ebc10bb0653ded7
+Filename: ./debs/com.thebesttimeyt1.multiagent_1.1_iphoneos-arm.deb
+Size: 436646
+MD5sum: 43ae5a89c21f07c12aeaf8bb45d75364
+SHA1: 659164ee104bbdbc9ad5ad20c19e116c9074b48a
+SHA256: 3c311634869e842522a400e34002c2bb64477316211eeddce2274140b15528ec
 Section: Utilities
 Description: AI Agent for IOS (7-10.3) powered by Open Router
 Author: THEBESTTIMEYT
-Name: Multi Agent for Leagcy IOS (Open Router)
+Name: Multi Agent for Legacy IOS (Open Router)
 
